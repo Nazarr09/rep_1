@@ -24,4 +24,20 @@ int main()
 			count++;
 		}
 	}
+	cout << "A: ";
+	for (int i = 0; i < 12; i++)
+	{
+		cout << A[i] << " ";
+	}
+	cout << endl;
+	cout << "C: ";
+	for (int i = 0; i < 12; i++)
+	{
+		cout << C[i] << " ";
+	}
+	cout << endl;
+	if (count > 0)
+	{
+		cout << "Product of non-zero elements in C: " << product << endl;
+	}
 }
