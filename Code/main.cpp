@@ -9,4 +9,9 @@ int main()
 		if (k >= 10)
 		cout << "Error" << endl;
 	} while (k >= 10 || k == 0);
+	int C[12];
+	for (int i = 0; i < 12; i++)
+	{
+		C[i] = A[i] % k;
+	}
 }
