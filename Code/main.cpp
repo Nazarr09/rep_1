@@ -14,4 +14,14 @@ int main()
 	{
 		C[i] = A[i] % k;
 	}
+	int product = 1;
+	int count = 0;
+	for (int i = 0; i < 12; i++)
+	{
+		if (C[i] != 0)
+		{
+			product *= C[i];
+			count++;
+		}
+	}
 }
