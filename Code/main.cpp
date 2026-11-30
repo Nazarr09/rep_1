@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+	int A[12] = { 12, 23, -63, 0, 54, 16, 7, 1, 9, 1, 100, 12 };
+	int k;
+	do {
+		cin >> k;
+		if (k >= 10)
+		cout << "Error" << endl;
+	} while (k >= 10 || k == 0);
+}
